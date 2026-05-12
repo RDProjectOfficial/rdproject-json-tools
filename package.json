@@ -1,0 +1,36 @@
+{
+  "name": "@rdproject/json-tools",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "A simple logger and JSON utility toolkit",
+  "author": "RDProject <rdprojectnew@gmail.com>",
+  "license": "MIT",
+
+  "exports": {
+    "./jsonHelper": "./src/jsonHelper.js",
+    "./logger": "./src/LoggerUtil.js"
+  },
+
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/RDProjectOfficial/rdproject-json-tools.git"
+  },
+
+  "keywords": [
+    "logger",
+    "utility",
+    "log levels",
+    "json",
+    "file",
+    "write",
+    "read"
+  ],
+
+  "files": [
+    "src/"
+  ],
+
+  "publishConfig": {
+    "access": "public"
+  }
+}
